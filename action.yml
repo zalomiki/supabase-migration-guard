@@ -1,0 +1,39 @@
+name: Supabase Migration Guard
+description: Check timestamped SQL migrations and compare their history with a Git baseline. No database connection.
+branding:
+  icon: git-pull-request
+  color: green
+
+inputs:
+  migrations-dir:
+    description: Migration directory in the checked-out project
+    required: false
+    default: supabase/migrations
+  base-ref:
+    description: Optional local Git revision containing the migration history to preserve
+    required: false
+    default: ''
+  format:
+    description: Output format (text or json)
+    required: false
+    default: text
+
+runs:
+  using: composite
+  steps:
+    - name: Check SQL migration history
+      shell: bash
+      env:
+        GUARD_HOME: ${{ github.action_path }}
+        GUARD_DIR: ${{ inputs['migrations-dir'] }}
+        GUARD_BASE: ${{ inputs['base-ref'] }}
+        GUARD_FORMAT: ${{ inputs.format }}
+      run: |
+        set -euo pipefail
+        cd -- "$GITHUB_WORKSPACE"
+        node -e 'if (Number(process.versions.node.split(".")[0]) < 20) { console.error("Migration Guard requires Node.js 20 or newer."); process.exit(2); }'
+        args=(--dir "$GUARD_DIR" --format "$GUARD_FORMAT")
+        if [[ -n "$GUARD_BASE" ]]; then
+          args+=(--base "$GUARD_BASE")
+        fi
+        node "$GUARD_HOME/bin/migration-guard.mjs" "${args[@]}"

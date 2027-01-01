@@ -1,0 +1,17 @@
+{
+  "name": "@zalomiki/supabase-migration-guard",
+  "version": "0.1.0",
+  "description": "Check timestamped Supabase SQL migrations for invalid names and rewritten Git history, without a database connection.",
+  "license": "MIT",
+  "author": "Zakhar Lomzov",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "migration-guard": "bin/migration-guard.mjs" },
+  "exports": "./src/check.mjs",
+  "files": ["bin/", "src/", "action.yml", "README.md", "LICENSE", "CHANGELOG.md", "docs/", "assets/", "examples/", "CONTRIBUTING.md", "SECURITY.md"],
+  "scripts": { "test": "node --test" },
+  "repository": { "type": "git", "url": "git+https://github.com/zalomiki/supabase-migration-guard.git" },
+  "homepage": "https://github.com/zalomiki/supabase-migration-guard#readme",
+  "bugs": { "url": "https://github.com/zalomiki/supabase-migration-guard/issues" },
+  "keywords": ["supabase", "postgresql", "migrations", "git", "github-action", "cli"]
+}

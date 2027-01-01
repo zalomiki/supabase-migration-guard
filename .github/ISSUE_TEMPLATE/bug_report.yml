@@ -1,0 +1,28 @@
+name: Report a false result or bug
+description: Show a small migration history that produces the wrong result.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic migration names and SQL. Please leave out private schema details, credentials, and production logs. For sensitive reports, see SECURITY.md.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Guard version or commit, Node.js version, Git version, and operating system.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Smallest example
+      description: Which files were present at the base revision, what changed, and what command or Action inputs did you use?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+      description: Include the finding code and exit status if available.
+    validations:
+      required: true

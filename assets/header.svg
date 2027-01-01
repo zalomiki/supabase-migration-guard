@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-labelledby="title desc">
+  <title id="title">Migration Guard</title>
+  <desc id="desc">Two aligned file histories. The second keeps the same two checkpoints and appends a third, highlighted in lime.</desc>
+  <rect x="1" y="1" width="998" height="178" rx="14" fill="#121513" stroke="#313832"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#adb6ad">
+    <text x="35" y="42" font-size="13" letter-spacing="2">SUPABASE / MIGRATIONS</text>
+    <text x="36" y="145" font-size="17">A file-history check for pull requests.</text>
+  </g>
+  <text x="32" y="105" font-family="system-ui, -apple-system, Helvetica, sans-serif" font-weight="650" font-size="57" letter-spacing="-2.5" fill="#f5f3ec">Migration Guard</text>
+  <g transform="translate(593 0)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#c6cec6">
+    <path d="M0 26v128" stroke="#343c35"/>
+    <text x="26" y="66">BASE</text><text x="26" y="119">HEAD</text>
+    <path d="M108 60h116m-116 53h202" stroke="#79867b" stroke-width="2"/>
+    <path d="M130 67v39m82-39v39" stroke="#5f6e60" stroke-dasharray="3 5"/>
+    <g fill="#121513" stroke="#a8b5a9" stroke-width="2">
+      <circle cx="130" cy="60" r="7"/><circle cx="212" cy="60" r="7"/>
+      <circle cx="130" cy="113" r="7"/><circle cx="212" cy="113" r="7"/>
+    </g>
+    <path d="M219 113h83" stroke="#d4f24c" stroke-width="2"/>
+    <circle cx="307" cy="113" r="9" fill="#d4f24c"/>
+    <path d="M303 113h8m-4-4v8" stroke="#1b2415" stroke-width="1.7"/>
+  </g>
+</svg>

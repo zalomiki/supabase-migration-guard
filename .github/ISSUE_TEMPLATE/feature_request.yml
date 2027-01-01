@@ -1,0 +1,18 @@
+name: Suggest a check or improvement
+description: Explain the migration mistake or workflow friction you want to prevent.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem did you encounter?
+      description: Describe it with a small synthetic example; do not include private data.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should the guard accept or flag?
+      description: A passing and failing example help us understand the boundary.
+    validations:
+      required: true
